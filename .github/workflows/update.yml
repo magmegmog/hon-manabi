@@ -3,7 +3,7 @@ name: Update feeds
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 21 * * *'
+    - cron: '17 07 * * *'
   push:
     branches: [main]
 
