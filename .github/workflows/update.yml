@@ -29,7 +29,7 @@ jobs:
       - run: python3 collect.py
       - run: |
           mkdir -p public
-          cp index.html manifest.json data.json sources.json public/
+          cp index.html manifest.json data.json sources.json *.png public/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
