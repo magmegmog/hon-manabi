@@ -1,0 +1,15 @@
+[
+{"name":"東京創元社 新刊文庫","category":"新刊・近刊","url":"https://www.tsogen.co.jp/np/newbooks_bunko.rss"},
+{"name":"東京創元社 新刊単行本","category":"新刊・近刊","url":"https://www.tsogen.co.jp/np/newbooks_book.rss"},
+{"name":"東京創元社 近刊文庫","category":"新刊・近刊","url":"https://www.tsogen.co.jp/np/comingbooks_bunko.rss"},
+{"name":"東京創元社 近刊単行本","category":"新刊・近刊","url":"https://www.tsogen.co.jp/np/comingbooks_book.rss"},
+{"name":"東京創元社マガジン","category":"文学・SF・ホラー","url":"https://note.com/tokyosogensha/rss"},
+{"name":"早川書房","category":"文学・SF・ホラー","url":"https://www.hayakawabooks.com/rss"},
+{"name":"光文社新書","category":"哲学・人文","url":"https://shinsho.kobunsha.com/rss"},
+{"name":"人文書院","category":"哲学・人文","url":"https://note.com/jimbunshoin/rss"},
+{"name":"ミネルヴァ書房","category":"哲学・人文","url":"https://note.com/minervashobo_/rss"},
+{"name":"慶應義塾大学出版会","category":"哲学・人文","url":"https://note.com/keioup/rss"},
+{"name":"講談社サイエンティフィク","category":"科学・数学","url":"https://note.com/kspub/rss"},
+{"name":"理化学研究所 研究成果","category":"科学・数学","url":"https://www.riken.jp/feed/press_feed/"},
+{"name":"理化学研究所 特集","category":"科学・数学","url":"https://www.riken.jp/feed/closeup_feed/"}
+]
